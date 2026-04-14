@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Island.select',
+  title: 'Infract',
   description: 'Votre écosystème d\'apps en un seul endroit',
 }
 
